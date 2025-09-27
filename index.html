@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgriFront</title>
+  <link rel="stylesheet" href="./style/style.css" type="text/css">
+</head>
+<body>
+  <header>
+    <div><h1>AgriFront</h1><small>Farm Management & Marketplace</small></div>
+    <nav>
+      <button id="nav-dashboard" class="active">Dashboard</button>
+      <button id="nav-market">Marketplace</button>
+      <button id="nav-farms">Farms</button>
+      <button id="nav-weather">Weather</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="content"></section>
+    <aside>
+      <div class="card">
+        <h4>Quick actions</h4>
+        <button class="btn" onclick="showMarket()">Go to Marketplace</button>
+        <button class="btn" onclick="showAddFarm()">Add Farm</button>
+      </div>
+      <div class="card">
+        <h4>Notifications</h4>
+        <ul>
+          <li>Harvest reminder — Ife Farm (in 3 days)</li>
+          <li>Price alert — Tomato price up 8%</li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer>© <span id="year"></span> AgriFront • Prototype</footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
